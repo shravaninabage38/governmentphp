@@ -1,0 +1,176 @@
+<?php
+include("language.php");
+?>
+<html>
+<head>
+<title>Government Scheme Finder System - Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+.container{
+    width:750px;
+    margin:50px auto;
+    background:#fff;
+    border:3px solid black;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.header{
+    background:linear-gradient(to right,#003b7a,#0056b3);
+    color:white;
+    padding:16px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    border-bottom:2px solid black;
+}
+
+.form-box{
+    width:500px;
+    margin:40px auto;
+}
+
+h1{
+    text-align:center;
+    font-size:42px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.sub{
+    text-align:center;
+    color:#555;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+label{
+    display:block;
+    font-size:16px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+input[type="text"],
+input[type="password"]{
+    width:100%;
+    padding:13px;
+    border:1px solid #cfd8dc;
+    border-radius:6px;
+    font-size:15px;
+    margin-bottom:20px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:15px;
+}
+
+.row a{
+    text-decoration:none;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+.login-btn{
+    width:100%;
+    padding:13px;
+    background:linear-gradient(to right,#0d6efd,#0056d6);
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.register{
+    text-align:center;
+    margin-top:25px;
+    font-size:18px;
+}
+
+.register a{
+    text-decoration:none;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+</style>
+
+<script>
+function login()
+{
+    var user = document.getElementById("username").value;
+    var pass = document.getElementById("password").value;
+
+    if(user != "" && pass != "")
+    {
+        alert("Login Successfully");
+    }
+    else
+    {
+        alert("Please Enter Username and Password");
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        🏛️ <?php echo $lang['title']; ?>
+    </div>
+
+    <div class="form-box">
+
+        <h1><?php echo $lang['welcome']; ?></h1>
+
+       <p class="sub"><?php echo $lang['login_account']; ?></p>
+
+       <label><?php echo $lang['email_mobile']; ?></label>
+        <input type="text" id="username" placeholder="<?php echo $lang['enter_email']; ?>"
+
+       <label><?php echo $lang['password']; ?></label>
+        <input type="password" id="password" placeholder="<?php echo $lang['enter_password']; ?>"
+
+        <div class="row">
+            <div>
+                <input type="checkbox"> <?php echo $lang['remember']; ?>
+            </div>
+
+            <a href="#"><?php echo $lang['forgot']; ?></a>
+        </div>
+
+        <button class="login-btn" onclick="login()"><?php echo $lang['login']; ?></button>
+
+        <div class="register">
+           <?php echo $lang['newuser']; ?>
+            <a href="#"><?php echo $lang['register_here']; ?></a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

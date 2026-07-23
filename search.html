@@ -1,0 +1,248 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Government Scheme Finder System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function searchScheme()
+{
+    var text=document.getElementById("scheme").value.trim();
+
+    if(text=="")
+    {
+        alert("Please enter Scheme Name");
+        return false;
+    }
+
+    window.location.href="eligibility.html";
+    return false;
+}
+
+function openEligibility()
+{
+    window.location.href="eligibility.html";
+}
+function changeLanguage()
+{
+    var lang = document.getElementById("language").value;
+
+    if(lang=="en")
+    {
+        document.getElementById("title").innerHTML="Search Government Schemes";
+        document.getElementById("catlabel").innerHTML="Select Category";
+        document.getElementById("statelabel").innerHTML="Select State";
+        document.getElementById("deptlabel").innerHTML="Select Department";
+        document.getElementById("langlabel").innerHTML="Select Language";
+        document.getElementById("popular").innerHTML="Popular Categories";
+    }
+
+    else if(lang=="hi")
+    {
+        document.getElementById("title").innerHTML="सरकारी योजनाएँ खोजें";
+        document.getElementById("catlabel").innerHTML="श्रेणी चुनें";
+        document.getElementById("statelabel").innerHTML="राज्य चुनें";
+        document.getElementById("deptlabel").innerHTML="विभाग चुनें";
+        document.getElementById("langlabel").innerHTML="भाषा चुनें";
+        document.getElementById("popular").innerHTML="लोकप्रिय श्रेणियाँ";
+    }
+
+    else if(lang=="mr")
+    {
+        document.getElementById("title").innerHTML="शासकीय योजना शोधा";
+        document.getElementById("catlabel").innerHTML="श्रेणी निवडा";
+        document.getElementById("statelabel").innerHTML="राज्य निवडा";
+        document.getElementById("deptlabel").innerHTML="विभाग निवडा";
+        document.getElementById("langlabel").innerHTML="भाषा निवडा";
+        document.getElementById("popular").innerHTML="लोकप्रिय विभाग";
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<div class="header">
+
+<img src="ashok.png" class="logo">
+<h2>GOVERNMENT SCHEME FINDER SYSTEM</h2>
+
+</div>
+
+<!-- Container -->
+
+<div class="container">
+
+<h1 id="title">Search Government Schemes</h1>
+
+<!-- Search Box -->
+
+<form onsubmit="return searchScheme();">
+
+<div class="search-box">
+
+<input
+type="text"
+id="scheme"
+placeholder="Enter Scheme Name or Keyword...">
+
+<button type="submit">
+Search
+</button>
+
+</div>
+
+</form>
+
+<!-- Filter Row -->
+
+<div class="row">
+
+<div class="box">
+
+<label id="catlabel">Select Category</label>
+
+<select onchange="openEligibility()">
+
+<option>Select Category</option>
+
+<option>Agriculture</option>
+
+<option>Education</option>
+
+<option>Health</option>
+
+<option>Employment</option>
+
+<option>Women & Child</option>
+
+<option>Rural Development</option>
+
+<option>Social Justice</option>
+
+<option>Housing</option>
+
+</select>
+
+</div>
+
+<div class="box">
+
+<label id="statelabel">Select State</label>
+
+<select>
+
+<option>Select State</option>
+
+<option>Maharashtra</option>
+
+<option>Gujarat</option>
+
+<option>Karnataka</option>
+
+<option>Goa</option>
+
+<option>Delhi</option>
+
+<option>Rajasthan</option>
+
+<option>Uttar Pradesh</option>
+
+</select>
+
+</div>
+
+<div class="box">
+
+<label id="deptlabel">Select Department</label>
+
+<select onchange="openEligibility()">
+
+<option>Select Department</option>
+
+<option>Agriculture</option>
+
+<option>Education</option>
+
+<option>Health</option>
+
+<option>Women & Child</option>
+
+<option>Social Welfare</option>
+
+</select>
+
+</div>
+
+<div class="box">
+
+<label id="langlabel">Select Language</label>
+
+<select id="language" onchange="changeLanguage()">
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="mr">Marathi</option>
+</select>
+
+</div>
+
+</div>
+
+<h2 class="title">Popular Categories</h2>
+
+<div class="categories">
+<div class="cat" onclick="openEligibility()">
+Agriculture
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Education
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Health
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Employment
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Women & Child
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Rural Development
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Social Justice
+</div>
+
+<div class="cat" onclick="openEligibility()">
+Housing
+</div>
+
+</div>
+
+<br><br>
+
+<div class="footer">
+
+<p>
+© 2026 Government Scheme Finder System
+</p>
+
+</div>
+
+</div>
+
+
+</body>
+</html>
